@@ -35,12 +35,29 @@ RealEstate-Manager-App/
 
 ## 🚀 How to Run
 
-```bash
-git clone https://github.com/Jay07090/RealEstate-Manager-App.git
-cd RealEstate-Manager-App
-javac *.java
-java MainApp
-```
+### Prerequisites
+
+- Java JDK 17 or later
+- JavaFX SDK
+- VS Code / IntelliJ IDEA
+
+### Steps
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Jay07090/RealEstate-Manager-App.git
+   cd RealEstate-Manager-App
+   ```
+
+2. Configure the JavaFX SDK in your IDE.
+
+3. Add the following VM options:
+
+   ```bash
+   --module-path /path/to/javafx-sdk/lib --add-modules javafx.controls,javafx.fxml
+   ```
+
+4. Run `MainApp.java`.
 
 ## 📌 Future Improvements
 
