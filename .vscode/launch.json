@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Real Estate App",
+            "request": "launch",
+            "mainClass": "MainApp",
+            "vmArgs": "--module-path /Users/jaypatel/javafx-sdk-26/lib --add-modules javafx.controls,javafx.fxml",
+            "classpath": [
+                "/Users/jaypatel/javafx-sdk-26/lib/*",
+                "${workspaceFolder}/src"
+            ]
+        }
+    ]
+}
